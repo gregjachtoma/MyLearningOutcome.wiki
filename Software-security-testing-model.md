@@ -7,6 +7,7 @@ By the increasing use of software in more and more
 areas of our daily life.
 
 **Types of security requirements:**
+
 Confidentiality,
 Integrity,
 Authorization,
